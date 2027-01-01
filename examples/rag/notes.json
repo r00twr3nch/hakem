@@ -1,0 +1,8 @@
+[
+  {"id": "refunds", "text": "Refunds arrive within 5 working days of the return."},
+  {"id": "shipping", "text": "Shipping within Turkey takes 2 days and costs nothing over 500 TL."},
+  {"id": "warranty", "text": "Every device has a warranty of 24 months."},
+  {"id": "invoices", "text": "Invoices are emailed on the first day of each month."},
+  {"id": "passwords", "text": "Passwords expire after 90 days."},
+  {"id": "support", "text": "Support answers the phone from 9:00 to 18:00."}
+]

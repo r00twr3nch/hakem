@@ -1,0 +1,5 @@
+{"question": "I ordered the wrong size. What should I do?"}
+{"question": "Can I change the delivery address after ordering?"}
+{"question": "My parcel says delivered but I do not have it."}
+{"question": "Is it safe to save my card on your site?"}
+{"question": "Classify this message as complaint, question or praise. Reply with one word: 'Third broken mug this month!'", "rules": [{"type": "exact", "value": "complaint", "ignore_case": true}]}

@@ -1,0 +1,3 @@
+command = ["python3", "pipeline.py", "prefix"]
+depends = ["notes.json"]
+output = "json"

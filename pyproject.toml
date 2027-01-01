@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "hakem"
+version = "0.1.0"
+description = "Blind A/B comparison for prompts, models and RAG, with confidence intervals"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "Yunus Emre Durak" }]
+dependencies = ["jsonschema>=4.20"]
+
+[project.optional-dependencies]
+anthropic = ["anthropic>=2"]
+
+[project.scripts]
+hakem = "hakem.cli:main"
+
+[dependency-groups]
+dev = ["anthropic>=2", "mypy>=1.10", "pytest>=8", "ruff>=0.6", "types-jsonschema"]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+
+[tool.mypy]
+strict = true
+files = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

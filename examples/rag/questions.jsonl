@@ -1,0 +1,10 @@
+{"id": "refund", "question": "When do I get my refund?", "relevant": ["refunds"], "rules": [{"type": "contains", "value": "5 working days"}, {"type": "citations"}]}
+{"id": "ship", "question": "How long does it take to ship?", "relevant": ["shipping"], "rules": [{"type": "contains", "value": "2 days"}, {"type": "citations"}]}
+{"id": "warranty", "question": "How long is the warranty?", "relevant": ["warranty"], "rules": [{"type": "contains", "value": "24 months"}, {"type": "citations"}]}
+{"id": "invoice", "question": "When is my invoice sent?", "relevant": ["invoices"], "rules": [{"type": "contains", "value": "first day"}, {"type": "citations"}]}
+{"id": "password", "question": "Does my password expire?", "relevant": ["passwords"], "rules": [{"type": "contains", "value": "90 days"}, {"type": "citations"}]}
+{"id": "phone", "question": "When can I phone support?", "relevant": ["support"], "rules": [{"type": "contains", "value": "18:00"}, {"type": "citations"}]}
+{"id": "invoicing", "question": "Invoicing dates?", "relevant": ["invoices"], "rules": [{"type": "contains", "value": "first day"}, {"type": "citations"}]}
+{"id": "refunded", "question": "Was I refunded?", "relevant": ["refunds"], "rules": [{"type": "contains", "value": "5 working days"}, {"type": "citations"}]}
+{"id": "shipped", "question": "Is it shipped free?", "relevant": ["shipping"], "rules": [{"type": "contains", "value": "500 TL"}, {"type": "citations"}]}
+{"id": "supported", "question": "Supported hours?", "relevant": ["support"], "rules": [{"type": "contains", "value": "9:00"}, {"type": "citations"}]}
