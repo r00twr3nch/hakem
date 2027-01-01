@@ -149,6 +149,10 @@ pip install -e ".[anthropic]" mypy pytest ruff types-jsonschema
 ruff check . && mypy && pytest
 ```
 
+## License
+
+[MIT](LICENSE)
+
 ## Türkçe
 
 hakem, bir yapay zekâ özelliğinin iki sürümünü aynı sorularla karşılaştırır ve hangisinin ne kadar iyi olduğunu, bundan ne kadar emin olduğuyla birlikte söyler. Yargıç modelin insanla ne kadar uyuştuğunu da ölçer. Anahtar gerektirmeyen bir örnek için [examples/rag](examples/rag) klasörüne bakabilirsin.

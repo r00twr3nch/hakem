@@ -8,6 +8,8 @@ version = "0.1.0"
 description = "Blind A/B comparison for prompts, models and RAG, with confidence intervals"
 readme = "README.md"
 requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
 authors = [{ name = "Yunus Emre Durak" }]
 dependencies = ["jsonschema>=4.20"]
 
